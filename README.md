@@ -41,7 +41,7 @@ deployment, packet analysis, and vulnerability assessment.
 ## Screenshots
 
 ### VirtualBox — All 3 VMs Running
-![VirtualBox VMs](VMs.png)
+![VirtualBox VMs](VM.png)
 
 
 ### Metasploitable2 — ifconfig showing IP
