@@ -39,14 +39,16 @@ deployment, packet analysis, and vulnerability assessment.
 - Took snapshots of all VMs at clean state for easy reset
 
 ## Screenshots
+
 ### VirtualBox — All 3 VMs Running
-[screenshot here]
+![VirtualBox VMs](VM.png)
+
 
 ### Metasploitable2 — ifconfig showing IP
-[screenshot here]
+![Metasploitable2 ifconfig](metasploitable2.png)
 
 ### Kali — Ping verification to Metasploitable2
-[screenshot here]
+![Kali Ping](kali.png)
 
 ## Tools Used
 - Oracle VirtualBox
